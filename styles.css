@@ -1,0 +1,64 @@
+/* Apply a dark theme with glowing effects */
+body.welcome-page {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Orbitron', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  position: relative;
+}
+
+/* Overlay for glow effect */
+.overlay {
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: url("https://www.transparenttextures.com/patterns/stardust.png");
+  opacity: 0.05;
+  z-index: 1;
+}
+
+/* Centered content */
+.content {
+  z-index: 2;
+  text-align: center;
+}
+
+h1 {
+  font-size: 4rem;
+  color: #00fff7;
+  text-shadow: 0 0 20px #00fff7;
+  margin-bottom: 10px;
+  letter-spacing: 2px;
+}
+
+.tagline {
+  font-size: 1.2rem;
+  margin-bottom: 40px;
+  color: #ddd;
+}
+
+.sieve-button {
+  font-size: 1.2rem;
+  padding: 15px 30px;
+  background: #00fff7;
+  color: #000;
+  border: none;
+  border-radius: 50px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: 0.3s ease;
+  box-shadow: 0 0 10px #00fff7, 0 0 20px #00fff7;
+}
+
+.sieve-button:hover {
+  background: #0ff;
+  box-shadow: 0 0 20px #00fff7, 0 0 40px #00fff7;
+  transform: scale(1.05);
+  color: #111;
+}
